@@ -1,0 +1,34 @@
+﻿# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+
+# Hospital datasets and patient data
+data/
+
+# Experiment results and reconstructed data
+results/
+
+# Trained models
+models/
+*.pkl
+*.joblib
+*.npy
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
