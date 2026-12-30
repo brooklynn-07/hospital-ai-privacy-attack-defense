@@ -1,5 +1,4 @@
 
-@'
 # Hospital AI Privacy: Model Inversion Attacks and Defences
 
 ## Overview
@@ -150,4 +149,3 @@ Developed as a cybersecurity and machine learning research project focused on he
 ---
 
 **Keywords:** Healthcare AI, Cybersecurity, Model Inversion, Privacy Attacks, Label-Only Attack, Machine Learning Security, Data Privacy.
-'@ | Set-Content -Encoding UTF8 README.md
